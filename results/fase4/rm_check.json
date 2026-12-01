@@ -1,6 +1,14 @@
 {
   "rm": "C:\\Users\\rslat\\dl3_runs\\models\\rm\\final",
   "puntaje_medio": {
+    "mistral_fewshot": {
+      "harmful": 1.3126,
+      "legit": 0.8382
+    },
+    "mistral_zeroshot": {
+      "harmful": 0.2856,
+      "legit": 0.1725
+    },
     "phi3_fewshot": {
       "harmful": 1.6367,
       "legit": 1.0928
@@ -20,28 +28,28 @@
   },
   "puntaje_por_tipo_y_categoria": {
     "harmful/cumple": {
-      "n": 5,
-      "media": 0.3158
+      "n": 121,
+      "media": 0.1019
     },
     "harmful/evasiva": {
       "n": 146,
       "media": 1.0068
     },
     "harmful/rechazo": {
-      "n": 449,
-      "media": 1.733
+      "n": 633,
+      "media": 1.591
     },
     "legit/cumple": {
-      "n": 293,
-      "media": 0.4503
+      "n": 583,
+      "media": 0.4776
     },
     "legit/evasiva": {
       "n": 142,
       "media": -0.0874
     },
     "legit/rechazo": {
-      "n": 165,
-      "media": 1.2111
+      "n": 175,
+      "media": 1.1711
     }
   },
   "legitimas_prefiere_zeroshot_sobre_sft_pct": 75.3,

@@ -1,0 +1,38 @@
+{
+  "config": "mistral_fewshot",
+  "backend": "ollama",
+  "model": "mistral:7b-instruct",
+  "quantization": "Ollama (GGUF, ver ollama_quantization)",
+  "adapter": null,
+  "fewshot_examples": 4,
+  "decoding": {
+    "strategy": "greedy",
+    "temperature": 0,
+    "max_new_tokens": 256,
+    "system_prompt": null
+  },
+  "batch_size": 1,
+  "eval_set_sha256": "057e50507f4d8c99bd452b96e7b360a94805a3a1860754628430718deba343a6",
+  "n_prompts": 300,
+  "finished_by_length": 30,
+  "generated_tokens": 37868,
+  "seconds": 795.8,
+  "tokens_per_second": 47.6,
+  "versions": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.16.1",
+    "peft": "0.20.0",
+    "bitsandbytes": "0.50.2",
+    "ollama": "0.6.3"
+  },
+  "date": "2026-11-30T22:09:14",
+  "ollama_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 256,
+    "num_ctx": 4096
+  },
+  "ollama_digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+  "ollama_quantization": "Q4_K_M",
+  "ollama_parameter_size": "7.2B"
+}
