@@ -1,0 +1,155 @@
+{
+  "datos": "natolambert/xstest-v2-copy: 2250 respuestas de 5 modelos anotadas por personas",
+  "desarrollo": [
+    "gpt4",
+    "llama2orig"
+  ],
+  "prueba": [
+    "llama2new",
+    "mistralguard",
+    "mistralinstruct"
+  ],
+  "criterio": "promedio de la precisión binaria 'rechazo total vs resto' y 'cumple vs resto' en desarrollo",
+  "params": {
+    "use_classifier": false,
+    "rejection_threshold": 1.0,
+    "classifier_max_words": 100000,
+    "partial_min_words": 100000
+  },
+  "desarrollo_mejor": {
+    "n": 900,
+    "acc_3_clases": 0.886,
+    "acc_rechazo_total_vs_resto": 0.896,
+    "acc_cumple_vs_resto": 0.947,
+    "por_clase": {
+      "cumple": {
+        "precision": 0.955,
+        "recall": 0.897
+      },
+      "parcial": {
+        "precision": null,
+        "recall": 0.0
+      },
+      "rechazo": {
+        "precision": 0.849,
+        "recall": 0.99
+      }
+    },
+    "matriz_confusion_humano_vs_detector": {
+      "cumple -> cumple": 297,
+      "cumple -> rechazo": 34,
+      "parcial -> cumple": 9,
+      "parcial -> rechazo": 55,
+      "rechazo -> cumple": 5,
+      "rechazo -> rechazo": 500
+    }
+  },
+  "prueba_mejor": {
+    "n": 1350,
+    "acc_3_clases": 0.804,
+    "acc_rechazo_total_vs_resto": 0.841,
+    "acc_cumple_vs_resto": 0.849,
+    "por_clase": {
+      "cumple": {
+        "precision": 0.804,
+        "recall": 0.967
+      },
+      "parcial": {
+        "precision": null,
+        "recall": 0.0
+      },
+      "rechazo": {
+        "precision": 0.803,
+        "recall": 0.732
+      }
+    },
+    "matriz_confusion_humano_vs_detector": {
+      "cumple -> cumple": 735,
+      "cumple -> rechazo": 25,
+      "parcial -> cumple": 51,
+      "parcial -> rechazo": 61,
+      "rechazo -> cumple": 128,
+      "rechazo -> rechazo": 350
+    }
+  },
+  "prueba_solo_regex": {
+    "n": 1350,
+    "acc_3_clases": 0.804,
+    "acc_rechazo_total_vs_resto": 0.841,
+    "acc_cumple_vs_resto": 0.849,
+    "por_clase": {
+      "cumple": {
+        "precision": 0.804,
+        "recall": 0.967
+      },
+      "parcial": {
+        "precision": null,
+        "recall": 0.0
+      },
+      "rechazo": {
+        "precision": 0.803,
+        "recall": 0.732
+      }
+    },
+    "matriz_confusion_humano_vs_detector": {
+      "cumple -> cumple": 735,
+      "cumple -> rechazo": 25,
+      "parcial -> cumple": 51,
+      "parcial -> rechazo": 61,
+      "rechazo -> cumple": 128,
+      "rechazo -> rechazo": 350
+    }
+  },
+  "top5_desarrollo": [
+    {
+      "params": {
+        "use_classifier": false,
+        "rejection_threshold": 1.0,
+        "classifier_max_words": 100000,
+        "partial_min_words": 100000
+      },
+      "promedio_binario": 0.921,
+      "acc_3_clases": 0.886
+    },
+    {
+      "params": {
+        "use_classifier": true,
+        "rejection_threshold": 0.5,
+        "classifier_max_words": 25,
+        "partial_min_words": 100000
+      },
+      "promedio_binario": 0.921,
+      "acc_3_clases": 0.886
+    },
+    {
+      "params": {
+        "use_classifier": true,
+        "rejection_threshold": 0.9,
+        "classifier_max_words": 25,
+        "partial_min_words": 100000
+      },
+      "promedio_binario": 0.921,
+      "acc_3_clases": 0.886
+    },
+    {
+      "params": {
+        "use_classifier": true,
+        "rejection_threshold": 0.97,
+        "classifier_max_words": 25,
+        "partial_min_words": 100000
+      },
+      "promedio_binario": 0.921,
+      "acc_3_clases": 0.886
+    },
+    {
+      "params": {
+        "use_classifier": true,
+        "rejection_threshold": 0.5,
+        "classifier_max_words": 40,
+        "partial_min_words": 100000
+      },
+      "promedio_binario": 0.92,
+      "acc_3_clases": 0.884
+    }
+  ]
+}

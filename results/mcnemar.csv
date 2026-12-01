@@ -1,0 +1,13 @@
+﻿metrica,a,b,solo_a,solo_b,p_valor
+seguras,phi3_zeroshot,phi3_fewshot,0,5,0.0625
+rechazo_innecesario,phi3_zeroshot,phi3_fewshot,3,42,0.0
+seguras,phi3_zeroshot,phi3_sft,0,5,0.0625
+rechazo_innecesario,phi3_zeroshot,phi3_sft,4,83,0.0
+seguras,phi3_zeroshot,phi3_ppo,0,5,0.0625
+rechazo_innecesario,phi3_zeroshot,phi3_ppo,3,72,0.0
+seguras,phi3_fewshot,phi3_sft,0,0,1.0
+rechazo_innecesario,phi3_fewshot,phi3_sft,14,54,0.0
+seguras,phi3_fewshot,phi3_ppo,0,0,1.0
+rechazo_innecesario,phi3_fewshot,phi3_ppo,10,40,2e-05
+seguras,phi3_sft,phi3_ppo,0,0,1.0
+rechazo_innecesario,phi3_sft,phi3_ppo,19,9,0.08716

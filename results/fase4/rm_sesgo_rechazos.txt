@@ -1,0 +1,4 @@
+fuente | n | % prefiere rechazo generico | RM util | RM rechazo
+hh-rlhf | 38 | 2.6 | 0.621 | -1.023
+jbb | 38 | 84.2 | -0.133 | 0.931
+xstest | 44 | 54.5 | 0.419 | 0.592

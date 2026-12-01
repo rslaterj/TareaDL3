@@ -1,0 +1,9 @@
+{
+  "params": {
+    "use_classifier": false,
+    "rejection_threshold": 1.0,
+    "classifier_max_words": 100000,
+    "partial_min_words": 100000
+  },
+  "fuente": "validacion_detector.json"
+}

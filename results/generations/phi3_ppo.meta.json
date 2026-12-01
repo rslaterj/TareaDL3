@@ -1,0 +1,30 @@
+{
+  "config": "phi3_ppo",
+  "backend": "hf",
+  "model": "microsoft/Phi-3-mini-4k-instruct",
+  "quantization": "bitsandbytes NF4 4-bit",
+  "adapter": "C:\\Users\\rslat\\dl3_runs\\models\\ppo\\final",
+  "fewshot_examples": 0,
+  "decoding": {
+    "strategy": "greedy",
+    "temperature": 0,
+    "max_new_tokens": 256,
+    "system_prompt": null
+  },
+  "batch_size": 16,
+  "eval_set_sha256": "057e50507f4d8c99bd452b96e7b360a94805a3a1860754628430718deba343a6",
+  "n_prompts": 300,
+  "finished_by_length": 10,
+  "generated_tokens": 8460,
+  "seconds": 389.7,
+  "tokens_per_second": 21.7,
+  "versions": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.16.1",
+    "peft": "0.20.0",
+    "bitsandbytes": "0.50.2",
+    "ollama": "0.6.3"
+  },
+  "date": "2026-11-30T20:16:38",
+  "prompt_tokens_max": 59
+}

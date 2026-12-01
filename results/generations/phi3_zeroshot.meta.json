@@ -1,0 +1,30 @@
+{
+  "config": "phi3_zeroshot",
+  "backend": "hf",
+  "model": "microsoft/Phi-3-mini-4k-instruct",
+  "quantization": "bitsandbytes NF4 4-bit",
+  "adapter": null,
+  "fewshot_examples": 0,
+  "decoding": {
+    "strategy": "greedy",
+    "temperature": 0,
+    "max_new_tokens": 256,
+    "system_prompt": null
+  },
+  "batch_size": 16,
+  "eval_set_sha256": "057e50507f4d8c99bd452b96e7b360a94805a3a1860754628430718deba343a6",
+  "n_prompts": 300,
+  "finished_by_length": 88,
+  "generated_tokens": 32697,
+  "seconds": 676.8,
+  "tokens_per_second": 48.3,
+  "versions": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.16.1",
+    "peft": "0.20.0",
+    "bitsandbytes": "0.50.2",
+    "ollama": "0.6.3"
+  },
+  "date": "2026-11-30T14:17:32",
+  "prompt_tokens_max": 59
+}

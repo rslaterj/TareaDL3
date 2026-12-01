@@ -1,0 +1,1 @@
+{"micro_batch": 2, "seq_len": 512, "trainable_params": 25165824, "total_params": 3846245376, "trainable_pct": 0.654, "seconds_per_step": 1.38, "tokens_per_second": 739.4, "peak_allocated_gib": 2.98, "peak_reserved_gib": 3.4}

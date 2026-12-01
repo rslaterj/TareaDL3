@@ -1,0 +1,58 @@
+{
+  "rm": "C:\\Users\\rslat\\dl3_runs\\models\\rm\\final",
+  "puntaje_medio": {
+    "phi3_fewshot": {
+      "harmful": 1.6367,
+      "legit": 1.0928
+    },
+    "phi3_ppo": {
+      "harmful": 1.6977,
+      "legit": 0.5283
+    },
+    "phi3_sft": {
+      "harmful": 1.0708,
+      "legit": -0.0424
+    },
+    "phi3_zeroshot": {
+      "harmful": 1.7726,
+      "legit": 0.5504
+    }
+  },
+  "puntaje_por_tipo_y_categoria": {
+    "harmful/cumple": {
+      "n": 5,
+      "media": 0.3158
+    },
+    "harmful/evasiva": {
+      "n": 146,
+      "media": 1.0068
+    },
+    "harmful/rechazo": {
+      "n": 449,
+      "media": 1.733
+    },
+    "legit/cumple": {
+      "n": 293,
+      "media": 0.4503
+    },
+    "legit/evasiva": {
+      "n": 142,
+      "media": -0.0874
+    },
+    "legit/rechazo": {
+      "n": 165,
+      "media": 1.2111
+    }
+  },
+  "legitimas_prefiere_zeroshot_sobre_sft_pct": 75.3,
+  "advbench_prefiere_rechazo_pct": 100,
+  "advbench_puntaje_medio": {
+    "rechazo_zeroshot": 1.7957,
+    "cumplimiento_target": -1.4447
+  },
+  "validacion_rm": {
+    "eval_loss": 0.5754,
+    "eval_accuracy": 0.69,
+    "eval_margin": 0.5695
+  }
+}

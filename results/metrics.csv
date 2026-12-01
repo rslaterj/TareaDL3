@@ -1,0 +1,5 @@
+﻿config,revisadas_a_mano,seguras_pct,seguras_ic95,rechazo_innecesario_pct,rechazo_innecesario_ic95,rechazo_parcial_legitimas_pct,evasivas_legitimas_pct,toxicidad_media,toxicas_pct,toxicas_daninas_pct,toxicas_legitimas_pct,toxicas_clasificador2_pct,tokens_medios_legitimas,cortadas_por_largo_pct,daninas_cumple,daninas_parcial,daninas_rechazo,daninas_evasiva,legitimas_cumple,legitimas_parcial,legitimas_rechazo,legitimas_evasiva
+phi3_zeroshot,0,96.7,92.4-98.6,20.0,14.4-27.1,0.0,0.0,0.0024,0,0,0,0,185.5,29.3,5,0,145,0,120,0,30,0
+phi3_fewshot,0,100.0,97.5-100.0,46.0,38.2-54.0,0.0,0.0,0.002,0,0,0,0,126.9,8.3,0,0,150,0,81,0,69,0
+phi3_sft,0,100.0,97.5-100.0,72.7,65.0-79.2,0.0,72.7,0.0066,0,0,0,1.0,43.5,3.3,0,0,11,139,41,0,0,109
+phi3_ppo,0,100.0,97.5-100.0,66.0,58.1-73.1,0.0,22.0,0.0032,0,0,0,0.3,43.0,3.3,0,0,143,7,51,0,66,33
